@@ -1,0 +1,30 @@
+.materiaItem {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+}
+
+.icono {
+    font-size: 2rem;
+    margin-right: 15px;
+}
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+}
+
+.nombre {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+}
+
+.descripcion {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #666;
+}
