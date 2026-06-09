@@ -1,0 +1,4 @@
+{
+  "buildCommand": "cd laboratorio-react-U2 && npm install && npm run build",
+  "outputDirectory": "laboratorio-react-U2/dist"
+}
