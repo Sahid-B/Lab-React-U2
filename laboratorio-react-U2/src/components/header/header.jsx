@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 export const Header = () => {
     return (
         <header className={styles.header}>
-            <h2>PlayStation Fan Portal</h2>
+            <h2>Sahid Bosquez - Ejemplo </h2>
             <nav>
                 <Link className={styles.itemsMenu} to="/">Inicio</Link>
                 <Link className={styles.itemsMenu} to="/nosotros">Nosotros</Link>
